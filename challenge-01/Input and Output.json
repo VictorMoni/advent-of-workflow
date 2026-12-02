@@ -1,0 +1,14 @@
+{
+  "input": {
+    "letterId": "L-0042",
+    "child": "Ada",
+    "text": "Dear Santa, I would like a Bicycle, a Chemistry Set and a puppy. Love, Ada"
+  },
+  "output": {
+    "letterId": "L-0042",
+    "child": "Ada",
+    "wishes": ["BIK", "CHM", "PUP"],
+    "niceScore": 92,
+    "giftCode": "GIFT-BIK-0042"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "input": {
+    "childId": "C-104",
+    "child": "Bo",
+    "deeds": [
+      {
+        "deed": "shared sledge",
+        "points": 20
+      },
+      {
+        "deed": "fed reindeer",
+        "points": 15
+      },
+      {
+        "deed": "snowball at elf",
+        "points": -10
+      },
+      {
+        "deed": "tidied workshop",
+        "points": 25
+      }
+    ]
+  },
+  "timeoutSeconds": 30,
+  "runs": {
+    "A": {
+      "instanceId": "968a669b81104aa6afc775c2eae036dd",
+      "status": "COMPLETED",
+      "output": {
+        "childId": "C-104",
+        "child": "Bo",
+        "score": 50,
+        "band": "grey",
+        "verdict": "naughty",
+        "decider": "operator",
+        "giftBudget": 0
+      }
+    },
+    "B": {
+      "instanceId": "f7d088b696a24460b86409143a368e7d",
+      "status": "COMPLETED",
+      "output": {
+        "childId": "C-104",
+        "child": "Bo",
+        "score": 50,
+        "band": "grey",
+        "verdict": "nice",
+        "decider": "timeout",
+        "giftBudget": 100
+      }
+    }
+  }
+}

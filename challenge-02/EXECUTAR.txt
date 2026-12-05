@@ -1,0 +1,47 @@
+Desafio 02 — Assembly Bay Seven
+
+Copie esta pasta challenge-02 para a raiz do seu clone de advent-of-workflow.
+Pré-requisitos: o mesmo ambiente funcional do desafio 01, com Docker,
+Dapr CLI/runtime 1.19+ e Diagrid Dev Dashboard.
+
+No terminal, dentro de challenge-02 (PowerShell):
+
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+dapr run --app-id challenge-02 --dapr-http-port 3500 -- .\.venv\Scripts\python.exe app.py
+
+Se a porta 3500 estiver em uso pelo desafio 01, encerre aquela execução
+ou use outra porta livre.
+
+Em outro terminal:
+
+diagrid-dev-dashboard
+
+Abra http://localhost:9090, selecione o app e a página Workflows.
+Selecione o ID impresso pelo programa e abra Event History.
+Capture a região que mostra as seis atividades manufacture agendadas
+antes da primeira conclusão. Mantenha o terminal do app aberto.
+
+Resultado esperado (exemplo, NÃO é evidência de execução):
+{
+  "crateId": "CR-7",
+  "totalToys": 6,
+  "builtToys": 5,
+  "defectiveToys": ["YOYO"],
+  "totalWeightGrams": 5000
+}
+
+Depois de executar, copie a saída REAL e salve a captura do histórico.
+Publique a pasta no seu fork e abra uma submissão do desafio 02 em:
+https://github.com/diagrid-labs/advent-of-workflow-leaderboard/issues/new?template=submission.yml
+Inclua o link do código, a saída real e a captura. A execução em Diagrid
+é opcional e tem uma captura adicional do grafo.
+
+Enunciado:
+https://github.com/diagrid-labs/advent-of-workflow/issues/9
+
+Validado em Dapr 1.19.2: COMPLETED, 5000 g e seis TaskScheduled antes do primeiro TaskCompleted. Evidências: Event History.png, Event History.json e Input and Output.json.
+
+Execução verificada em 05/12/2026, ID 202bed37bd76406bbb0e33d88c59db3a.
+Foi usado o Python de ..\challenge-01\.venv\Scripts\python.exe, com HTTP 3502 e gRPC 50002.
+

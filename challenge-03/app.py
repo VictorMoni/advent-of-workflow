@@ -89,7 +89,7 @@ def run_demo(evidence_dir):
         }
         print(f"Run {name}:\n{json.dumps(output, indent=2)}", flush=True)
     evidence_dir.mkdir(parents=True, exist_ok=True)
-    (evidence_dir / "Input and Output.json").write_text(
+    (evidence_dir / "result.json").write_text(
         json.dumps(evidence, indent=2) + "\n", encoding="utf-8"
     )
 

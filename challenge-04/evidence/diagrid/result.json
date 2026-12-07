@@ -1,0 +1,27 @@
+{
+  "input": {
+    "reindeer": "Comet",
+    "cycle": 1,
+    "cycleBudget": 6,
+    "alerts": []
+  },
+  "instanceId": "297ea41070694a4a80d5c5d4b791f81f",
+  "output": {
+    "reindeer": "Comet",
+    "cyclesRun": 4,
+    "alerts": [
+      {
+        "cycle": 2,
+        "metric": "heartRate",
+        "value": 91
+      },
+      {
+        "cycle": 3,
+        "metric": "harnessTension",
+        "value": 455
+      }
+    ],
+    "alertCount": 2,
+    "status": "flight-ready"
+  }
+}

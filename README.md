@@ -59,6 +59,14 @@ dapr init
 
 Any language Dapr Workflow supports works: .NET, Java, Python, Go and JavaScript/TypeScript. Install the toolchain for the one you pick. See [Languages](#languages) below.
 
+For the Python solutions in this repository, create one shared virtual environment in the repository root and install the shared dependencies:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+Each challenge README shows how to run its app using this environment.
 ### 3. The Dapr Dev Dashboard (local, free, no account required)
 
 The [Dapr Dev Dashboard](https://github.com/diagridio/dev-dashboard) is a local tool that runs on your machine and shows your workflow runs. **It needs no account, no login and no authentication.**

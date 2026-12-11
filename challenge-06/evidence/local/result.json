@@ -1,0 +1,73 @@
+{
+  "input": {
+    "bankId": "B-3",
+    "tubes": [
+      {
+        "tubeId": "T1",
+        "failFirst": 2
+      },
+      {
+        "tubeId": "T2",
+        "failFirst": 0
+      },
+      {
+        "tubeId": "T3",
+        "failFirst": 1
+      },
+      {
+        "tubeId": "T4",
+        "failFirst": 0
+      },
+      {
+        "tubeId": "T5",
+        "failFirst": 2
+      },
+      {
+        "tubeId": "T6",
+        "failFirst": 0
+      }
+    ],
+    "supplier": "closed"
+  },
+  "instanceId": "0d664ca4cdca43879ed4821e39785ccf",
+  "output": {
+    "bankId": "B-3",
+    "tubes": [
+      {
+        "tubeId": "T1",
+        "attempts": 3
+      },
+      {
+        "tubeId": "T2",
+        "attempts": 1
+      },
+      {
+        "tubeId": "T3",
+        "attempts": 2
+      },
+      {
+        "tubeId": "T4",
+        "attempts": 1
+      },
+      {
+        "tubeId": "T5",
+        "attempts": 3
+      },
+      {
+        "tubeId": "T6",
+        "attempts": 1
+      }
+    ],
+    "totalAttempts": 11,
+    "wornTubes": [
+      "T1",
+      "T3",
+      "T5"
+    ],
+    "wornCount": 3,
+    "replacementOrder": {
+      "status": "failed",
+      "reason": "supplier closed"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "input": {
+    "missionId": "XMAS-26",
+    "stages": [
+      "fuel",
+      "align-gyros",
+      "warm-engines"
+    ],
+    "holdSeconds": 30
+  },
+  "instanceId": "f929bc8a-0a29-4fed-973f-b76fb02b4c85",
+  "output": {
+    "missionId": "XMAS-26",
+    "status": "launched",
+    "stages": [
+      {
+        "stage": "fuel",
+        "status": "complete"
+      },
+      {
+        "stage": "align-gyros",
+        "status": "complete"
+      },
+      {
+        "stage": "warm-engines",
+        "status": "complete"
+      },
+      {
+        "stage": "ignite",
+        "status": "complete"
+      }
+    ],
+    "stagesCompleted": 4
+  }
+}

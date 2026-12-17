@@ -1,0 +1,14 @@
+{
+  "instanceId": "challenge09-bonus-20261217b",
+  "status": "completed",
+  "output": {
+    "routeId": "R-9",
+    "version": "v2",
+    "regions": [
+      {"region": "north", "legs": 4},
+      {"region": "east", "legs": 3}
+    ],
+    "airspace": "clear",
+    "totalLegs": 7
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "instanceId": "73edb400-485d-42d3-9de9-98e10833303e",
+  "status": "COMPLETED",
+  "output": {
+    "batchId": "BATCH-19",
+    "crates": [
+      {"crateId": "C1", "itemCount": 4, "totalWeightGrams": 4050},
+      {"crateId": "C2", "itemCount": 4, "totalWeightGrams": 2350},
+      {"crateId": "C3", "itemCount": 4, "totalWeightGrams": 4200}
+    ],
+    "totalItems": 12,
+    "totalWeightGrams": 10600
+  }
+}

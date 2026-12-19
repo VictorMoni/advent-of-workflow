@@ -1,0 +1,9 @@
+apiVersion: dapr.io/v1alpha1
+kind: Configuration
+metadata:
+  name: advent-challenge-10
+spec:
+  workflow:
+    activityConcurrencyLimits:
+      - name: assemble
+        maxConcurrent: 3

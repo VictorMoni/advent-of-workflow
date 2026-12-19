@@ -4,9 +4,9 @@ The `assemble-batch` parent starts one `assemble-crate` child per crate. Each ch
 
 Expected output: C1 = 4 items / 4050 g; C2 = 4 items / 2350 g; C3 = 4 items / 4200 g; total = **12 items / 10600 g**.
 
-Verified Dapr OSS instance: `73edb400-485d-42d3-9de9-98e10833303e`. Its [Event History](http://localhost:9090) is available while the local sidecar and dashboard are running. The two `ROBOT` first attempts failed, then succeeded under the retry policy. The completed output is in [`evidence/local/result.json`](evidence/local/result.json).
+Verified Dapr OSS instance: `73edb400-485d-42d3-9de9-98e10833303e`. Its [Event History screenshot](evidence/local/event-history.png) shows the three child workflows and completion. The two `ROBOT` first attempts failed, then succeeded under the retry policy. The completed output is in [`evidence/local/result.json`](evidence/local/result.json).
 
-Verified Diagrid instance: [`challenge10-bonus-20261219`](https://catalyst.diagrid.io/workflows/advent-challenge-10/challenge10-bonus-20261219?project=advent-of-workflow). Its graph shows the three `assemble-crate` children. The completed output is in [`evidence/diagrid/result.json`](evidence/diagrid/result.json). The Diagrid app loads the `advent-challenge-10` Configuration with the same three-at-once limit.
+Verified Diagrid instance: [`challenge10-bonus-20261219`](https://catalyst.diagrid.io/workflows/advent-challenge-10/challenge10-bonus-20261219?project=advent-of-workflow). Its [workflow graph screenshot](evidence/diagrid/diagrid-workflow-graph.png) shows the three `assemble-crate` children. The completed output is in [`evidence/diagrid/result.json`](evidence/diagrid/result.json). The Diagrid app loads the `advent-challenge-10` Configuration with the same three-at-once limit.
 
 ## Dapr OSS run
 
